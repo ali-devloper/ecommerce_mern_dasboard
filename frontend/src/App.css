@@ -1,0 +1,63 @@
+@import "tailwindcss";
+body {
+  height: 100vh;
+}
+ul {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+li {
+  list-style: none;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-link.active {
+  color: red !important;
+  font-weight: 700;
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  margin: 0;
+}
+
+.signup-wrapper {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 500px;
+  margin: auto;
+}
+input {
+  margin-bottom: 1rem !important;
+  border: 1px solid gray;
+  padding: 0.5rem;
+  border-radius: 10px;
+  outline: none;
+}
+
+.invalid-input {
+  text-align: left;
+  margin-top: -17px;
+  margin-bottom: 15px;
+  color: red;
+}
+
+.product-list-container ul {
+  gap: 0;
+  margin-bottom: 0;
+}
+
+.product-list-container ul li {
+  border: 1px solid skyblue;
+  text-align: center;
+  width: 140px;
+  padding: 0.6rem 0;
+  cursor: text;
+}
